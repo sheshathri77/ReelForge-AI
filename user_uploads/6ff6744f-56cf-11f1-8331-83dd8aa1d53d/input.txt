@@ -1,0 +1,24 @@
+file 'Screenshot (32).png'
+duration 1
+file 'Screenshot (11).png'
+duration 1
+file 'Screenshot (10).png'
+duration 1
+file 'Screenshot (32).png'
+duration 1
+file 'Screenshot (11).png'
+duration 1
+file 'Screenshot (10).png'
+duration 1
+file 'Screenshot (32).png'
+duration 1
+file 'Screenshot (11).png'
+duration 1
+file 'Screenshot (10).png'
+duration 1
+file 'Screenshot (32).png'
+duration 1
+file 'Screenshot (11).png'
+duration 1
+file 'Screenshot (10).png'
+duration 1

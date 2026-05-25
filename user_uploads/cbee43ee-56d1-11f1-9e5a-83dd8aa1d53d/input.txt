@@ -1,0 +1,14 @@
+file 'dmitry-khnykin-1.jpg'
+duration 1
+file 'wallpapersden.com_better-call-saul-saul-goodman_1920x1080.jpg'
+duration 1
+file 'wallpapersden.com_better-call-saul-minimal-saul-goodman_3840x2160.jpg'
+duration 1
+file '2012620-2552x1442-desktop-hd-better-call-saul-background-photo.jpg'
+duration 1
+file 'Michael-Phelps-with-multiple-Olympic-medals.jpg'
+duration 1
+file 'Siuuuuuuuuuu.jpg'
+duration 1
+file 'Siuuuuuuuu.jpg'
+duration 1

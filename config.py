@@ -1,0 +1,1 @@
+ELEVENLABS_API_KEY = "sk_e76a4ff97a1b601dd2432bf18bafa8caff9e7c01bb583cf1"
